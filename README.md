@@ -22,5 +22,6 @@ I work on **machine learning**, with projects exploring generative models, synth
 | :---: | :--- | :--- |
 | 🧬 | [SAVAE](https://github.com/Patricia-A-Apellaniz/savae) | VAE-based survival analysis |
 | 🪄 | [VAE–BGM](https://github.com/Patricia-A-Apellaniz/vae-bgm_data_generator) | Synthetic data generation |
+| 📊 | [Divergence Estimator](https://github.com/Patricia-A-Apellaniz/divergence_estimator) | Discriminator-based divergence estimation |
 
 <p align="center"><i>Thanks for stopping by! 🌱</i></p>
