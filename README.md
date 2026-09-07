@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi, I’m Patricia 👋</h1>
+<p align="center"><strong>PhD in Machine Learning · Universidad Politécnica de Madrid</strong><br>📍 Madrid, Spain</p>
 
-<!--
-**Patricia-A-Apellaniz/Patricia-A-Apellaniz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://patricia-a-apellaniz.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://orcid.org/0000-0002-8604-9758"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 A little about me
+
+I work on **machine learning**, with projects exploring generative models, synthetic data and survival analysis.
+
+- 🧠 **Generative modelling** — learning useful representations with VAEs.
+- 🧬 **Survival analysis** — exploring time-to-event prediction.
+- 🐍 **Research in code** — sharing Python implementations of my work.
+
+### ✨ Explore my work
+
+| | Project | Focus |
+| :---: | :--- | :--- |
+| 🧬 | [SAVAE](https://github.com/Patricia-A-Apellaniz/savae) | VAE-based survival analysis |
+| 🪄 | [VAE–BGM](https://github.com/Patricia-A-Apellaniz/vae-bgm_data_generator) | Synthetic data generation |
+
+<p align="center"><i>Thanks for stopping by! 🌱</i></p>
