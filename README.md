@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I’m Patricia 👋</h1>
-<p align="center"><strong>PhD in Machine Learning · Universidad Politécnica de Madrid</strong><br>📍 Madrid, Spain</p>
+<p align="center"><strong>PhD in Machine Learning · Universidad Autónoma de Madrid</strong><br>📍 Madrid, Spain</p>
 
 <p align="center">
   <a href="https://patricia-a-apellaniz.github.io/"><img src="https://img.shields.io/badge/Website-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
