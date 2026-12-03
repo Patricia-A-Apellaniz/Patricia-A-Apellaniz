@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/neural-network.svg" width="100%" alt="Neural network animation">
+</p>
+
 <h1 align="center">Hi, I’m Patricia 👋</h1>
 <p align="center"><strong>PhD in Machine Learning · Universidad Autónoma de Madrid</strong><br>📍 Madrid, Spain</p>
 
